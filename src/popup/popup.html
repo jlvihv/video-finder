@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>视频嗅探器</h1>
+    </header>
+    <main>
+      <ul id="media-list" class="media-list">
+        <!-- 视频列表项将在这里动态生成 -->
+        <li class="empty-state">正在扫描页面...</li>
+      </ul>
+    </main>
+    <footer>
+      <button id="scan-btn">重新扫描</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
